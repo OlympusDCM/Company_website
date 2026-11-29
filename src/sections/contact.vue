@@ -4,7 +4,7 @@
             <h2>Contact us</h2>
             <p>Olympusdcm@gmail.com</p>
             <div class="contactIcons">
-                <a class="contactIcon" href="https://wa.me/573244764770" target="_blank" rel="noopener">
+                <a class="contactIcon" href="https://wa.me/584126154452" target="_blank" rel="noopener">
                     <ion-icon name="logo-whatsapp"></ion-icon>
                 </a>
                 <a class="contactIcon" href="https://www.linkedin.com/company/olympus-dcm/" target="_blank" rel="noopener">
