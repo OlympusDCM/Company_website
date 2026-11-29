@@ -8,8 +8,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Olympus DCM</title>
+    <script>
+      // Aplica el tema antes del primer paint para evitar parpadeo
+      (function () {
+        var stored = null;
+        try { stored = localStorage.getItem('olympus-theme'); } catch (e) {}
+        var theme = (stored === 'dark' || stored === 'light')
+          ? stored
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
   </head>
-  <body style="margin: 0;background-color: #ffffff;">
+  <body>
     <div id="app"></div>
 
 

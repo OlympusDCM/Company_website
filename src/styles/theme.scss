@@ -1,0 +1,81 @@
+// ============================================================
+// Olympus DCM – design tokens (light / dark)
+// Se importa una sola vez desde src/main.js
+// ============================================================
+
+:root {
+    color-scheme: light;
+
+    --bg: #ffffff;
+    --bg-soft: #f7f9fc;
+    --surface: #ffffff;
+    --surface-2: #f7f9fc;
+    --border: #e6eaf0;
+    --border-strong: #eef1f5;
+
+    --text: #333333;
+    --text-strong: #1a1a1a;
+    --text-muted: #555555;
+    --text-soft: #666666;
+    --text-faint: #888888;
+
+    --accent: #0066cc;
+    --accent-strong: #004d99;
+    --accent-rgb: 0, 102, 204;
+    --accent-soft: rgba(0, 102, 204, 0.08);
+
+    --nav-bg: #ffffff;
+    --footer-bg: #222222;
+    --footer-icon-bg: #333333;
+    --footer-icon-hover: #666666;
+
+    --shadow-1: rgba(0, 0, 0, 0.08);
+    --shadow-2: rgba(0, 0, 0, 0.16);
+    --shadow-accent: rgba(0, 102, 204, 0.12);
+
+    --hero-gradient: linear-gradient(100deg, #00408a 0%, #0066cc 25%, #7cc2ff 50%, #0066cc 75%, #00408a 100%);
+}
+
+html[data-theme='dark'] {
+    color-scheme: dark;
+
+    --bg: #0f1115;
+    --bg-soft: #141821;
+    --surface: #1a1f29;
+    --surface-2: #171b23;
+    --border: #2a3140;
+    --border-strong: #232a35;
+
+    --text: #e9edf3;
+    --text-strong: #ffffff;
+    --text-muted: #b9c1cd;
+    --text-soft: #a7b0be;
+    --text-faint: #8a94a3;
+
+    --accent: #4da3ff;
+    --accent-strong: #7cc2ff;
+    --accent-rgb: 77, 163, 255;
+    --accent-soft: rgba(77, 163, 255, 0.14);
+
+    --nav-bg: #12151b;
+    --footer-bg: #0b0d11;
+    --footer-icon-bg: #232a35;
+    --footer-icon-hover: #313b4d;
+
+    --shadow-1: rgba(0, 0,  0, 0.45);
+    --shadow-2: rgba(0, 0, 0, 0.6);
+    --shadow-accent: rgba(77, 163, 255, 0.18);
+
+    --hero-gradient: linear-gradient(100deg, #2b6fd6 0%, #4da3ff 25%, #cfe7ff 50%, #4da3ff 75%, #2b6fd6 100%);
+}
+
+html {
+    background-color: var(--bg);
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.35s ease, color 0.35s ease;
+}

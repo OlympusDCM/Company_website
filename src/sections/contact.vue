@@ -24,7 +24,7 @@
 
 <style scoped lang="scss">
     .contactSection {
-        background: #222;
+        background: var(--footer-bg);
         color: #fff;
         display: flex;
         align-items: center;
@@ -33,6 +33,7 @@
         width: 100%;
         gap: 60px;
         font-family: 'Inter', sans-serif;
+        transition: background-color 0.35s ease;
         .contactContent {
             display: flex;
             flex-direction: column;
@@ -56,11 +57,11 @@
                     align-items: center;
                     justify-content: center;
                     border-radius: 50%;
-                    background: #333;
+                    background: var(--footer-icon-bg);
                     transition: background 0.2s;
                     text-decoration: none;
                     &:hover {
-                        background: #666;
+                        background: var(--footer-icon-hover);
                     }
                     ion-icon {
                         font-size: 2rem;
